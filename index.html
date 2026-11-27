@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Two Posters — Tableside & Training Workspace</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="ambient-glow" id="ambientGlow" aria-hidden="true"></div>
+
+<div class="step-indicator" id="stepIndicator" aria-label="Pitch progress">
+  <span class="step-dot is-active" data-step="1">1 · HOOK</span>
+  <span class="step-line" aria-hidden="true"></span>
+  <span class="step-dot" data-step="2">2 · DEMO</span>
+  <span class="step-line" aria-hidden="true"></span>
+  <span class="step-dot" data-step="3">3 · BOOK</span>
+</div>
+
+<main class="split-showcase">
+
+  <!-- ================= LEFT · TABLESIDE ================= -->
+  <section class="side side-tableside" data-poster="ts" aria-label="Tableside demo poster">
+    <div class="poster poster-ts" data-tilt-poster>
+      <div class="poster-sheen" aria-hidden="true"></div>
+
+      <div class="ts-eyebrow">
+        <span class="ts-eyebrow-dot" aria-hidden="true"></span>
+        <span>DEMO 01 · HOSPITALITY</span>
+      </div>
+
+      <header class="ts-hook">
+        <h1 class="hook-title ts-hook-title">
+          <span class="hook-line">
+            <span class="hook-word" style="--i:0">20</span>
+            <span class="hook-word" style="--i:1">SWIPES.</span>
+          </span>
+          <span class="hook-line">
+            <span class="hook-word" style="--i:2">ONE</span>
+            <span class="hook-word accent" style="--i:3">PERFECT</span>
+            <span class="hook-word" style="--i:4">ORDER.</span>
+          </span>
+        </h1>
+        <p class="hook-sub ts-hook-sub">
+          Turn <em>“what do you want?”</em> into <em>“yes, please.”</em> — without the server lifting a finger.
+        </p>
+      </header>
+
+      <div class="ts-interactive">
+        <div class="ts-swipe-card" id="tsSwipeCard" tabindex="0" role="group"
+             aria-roledescription="swipeable question card"
+             aria-label="Drag left or right to answer. Keyboard: left arrow = nope, right arrow = yes, down arrow = maybe.">
+          <div class="ts-swipe-stamp" id="tsStamp" aria-hidden="true">YES!</div>
+          <div class="ts-swipe-top">
+            <span class="ts-swipe-q" id="tsQBadge">Q08 · MOOD</span>
+            <span class="ts-swipe-wx">☀️ 21°C · LUNCH</span>
+          </div>
+          <p class="ts-swipe-prompt" id="tsPrompt" aria-live="polite">Craving crisp, savory crunch with zero dairy?</p>
+          <div class="ts-swipe-hint" aria-hidden="true">← drag to answer →</div>
+        </div>
+      </div>
+
+      <div class="ts-body">
+        <div class="ts-body-card" style="--j:0">
+          <strong>Higher checks.</strong>
+          <span>Surfaces specials &amp; pairings without feeling pushy.</span>
+        </div>
+        <div class="ts-body-card" style="--j:1">
+          <strong>Zero sold-out friction.</strong>
+          <span>Hides 86’d dishes before guests ever see them.</span>
+        </div>
+        <div class="ts-body-card" style="--j:2">
+          <strong>Zero ongoing cost.</strong>
+          <span>Runs in the guest’s browser. No hosting. No logins.</span>
+        </div>
+        <div class="ts-body-card" style="--j:3">
+          <strong>Allergy shield built in.</strong>
+          <span>Hard-excludes allergens, flags notes in bold on the ticket.</span>
+        </div>
+      </div>
+
+      <div class="ts-stat">
+        <span class="ts-stat-num" data-target="1247">0</span>
+        <span class="ts-stat-label">orders served in demo</span>
+      </div>
+
+      <div class="ts-cta-slot">
+        <a class="ts-launch-btn magnetic" id="launchDemo1Btn"
+           href="https://example.com/tableside-demo" target="_blank" rel="noopener noreferrer">
+          Launch Tableside Demo <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <p class="cta-instruction">Opens in a new tab · no install required</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="split-divider" aria-hidden="true"></div>
+
+  <!-- ================= RIGHT · TRAINING ================= -->
+  <section class="side side-training" data-poster="tw" aria-label="Training workspace demo poster">
+    <div class="poster poster-tw" data-tilt-poster>
+      <div class="poster-sheen" aria-hidden="true"></div>
+
+      <div class="tw-eyebrow">
+        <span class="tw-eyebrow-dot" aria-hidden="true"></span>
+        <span>DEMO 02 · OPERATIONS</span>
+        <span class="tw-pwa-tag">PWA · OFFLINE</span>
+      </div>
+
+      <header class="tw-hook">
+        <h1 class="hook-title tw-hook-title">
+          <span class="hook-line">
+            <span class="hook-word" style="--i:0">TRAINING</span>
+            <span class="hook-word" style="--i:1">THAT</span>
+          </span>
+          <span class="hook-line">
+            <span class="hook-word accent" style="--i:2">FITS</span>
+            <span class="hook-word" style="--i:3">IN A</span>
+            <span class="hook-word" style="--i:4">POCKET.</span>
+          </span>
+        </h1>
+        <p class="hook-sub tw-hook-sub">
+          Manuals, videos, games &amp; checklists — in every team member’s pocket. Always current. Always on.
+        </p>
+      </header>
+
+      <div class="tw-interactive">
+        <div class="tw-quad-grid" role="group" aria-label="Explore the four training sectors">
+          <button class="tw-quad q-lib is-selected" data-tw-quad="lib" type="button" aria-pressed="true">
+            <span class="q-idx">01</span><span class="q-name">Library</span>
+          </button>
+          <button class="tw-quad q-vid" data-tw-quad="vid" type="button" aria-pressed="false">
+            <span class="q-idx">02</span><span class="q-name">Videos</span>
+          </button>
+          <button class="tw-quad q-gam" data-tw-quad="gam" type="button" aria-pressed="false">
+            <span class="q-idx">03</span><span class="q-name">Games</span>
+          </button>
+          <button class="tw-quad q-chk" data-tw-quad="chk" type="button" aria-pressed="false">
+            <span class="q-idx">04</span><span class="q-name">Checklists</span>
+          </button>
+          <div class="tw-vinyl-core" id="twVinyl" aria-hidden="true">
+            <div class="tw-vinyl-disc">
+              <div class="tw-vinyl-groove"></div>
+              <div class="tw-vinyl-sheen"></div>
+              <div class="tw-vinyl-label">HUB</div>
+            </div>
+          </div>
+        </div>
+        <p class="tw-quad-caption" id="twCaption" aria-live="polite">
+          <strong>01 Library:</strong> Store SOPs, manuals &amp; handbooks once — everyone sees the current version.
+        </p>
+      </div>
+
+      <div class="tw-body">
+        <div class="tw-body-card" style="--j:0">
+          <strong>Reclaim admin hours.</strong>
+          <span>Update once, every team sees it instantly.</span>
+        </div>
+        <div class="tw-body-card" style="--j:1">
+          <strong>Protect floor time.</strong>
+          <span>New hires train on demand — no pulling leads off shift.</span>
+        </div>
+        <div class="tw-body-card" style="--j:2">
+          <strong>Uniform standards.</strong>
+          <span>Identical safety &amp; QA protocols on every shift, every location.</span>
+        </div>
+        <div class="tw-body-card" style="--j:3">
+          <strong>60-second onboarding.</strong>
+          <span>Built-in spotlight tour — zero hand-holding required.</span>
+        </div>
+      </div>
+
+      <div class="tw-stat">
+        <span class="tw-stat-num" data-target="312">0</span>
+        <span class="tw-stat-label">teams trained in demo</span>
+      </div>
+
+      <div class="tw-cta-slot">
+        <a class="tw-launch-btn magnetic" id="launchDemo2Btn"
+           href="https://example.com/training-workspace-demo" target="_blank" rel="noopener noreferrer">
+          Launch Training Demo <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <p class="cta-instruction">Opens in a new tab · works offline</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
