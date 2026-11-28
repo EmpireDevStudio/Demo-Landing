@@ -260,27 +260,6 @@
   }
 
   // ------------------------------------------------------------------
-  // 6. STAT COUNTERS
-  // ------------------------------------------------------------------
-  function initStatCounters() {
-    document.querySelectorAll('[data-target]').forEach((el) => {
-      const target = parseInt(el.getAttribute('data-target'), 10);
-      if (!Number.isFinite(target)) return;
-      if (REDUCED) { el.textContent = target.toLocaleString(); return; }
-      const duration = 1800;
-      const start = performance.now();
-      const tick = (now) => {
-        const p = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = Math.floor(target * eased).toLocaleString();
-        if (p < 1) requestAnimationFrame(tick);
-        else el.textContent = target.toLocaleString();
-      };
-      requestAnimationFrame(tick);
-    });
-  }
-
-  // ------------------------------------------------------------------
   // 7. STEP INDICATOR — 1 Hook → 2 Demo (any interaction) → 3 Book (CTA)
   // ------------------------------------------------------------------
   function initStepIndicator() {
@@ -325,7 +304,6 @@
     initTrainingQuads(onInteract);
     initTiltAndGlow();
     initMagneticButtons();
-    initStatCounters();
     initDemoLinks();
   });
 })();
